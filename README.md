@@ -17,7 +17,7 @@
   <a href="https://www.thecodingskool.com">
     <img src="https://img.shields.io/badge/Website-The%20Coding%20Skool-171717?style=for-the-badge&logo=googlechrome&logoColor=ff5a1f" />
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:admin@thecodingskool.com">
     <img src="https://img.shields.io/badge/Email-Contact-ff5a1f?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
